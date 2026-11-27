@@ -173,3 +173,113 @@ body { color: var(--ego-ink); }
 @media screen and (max-width: 1023px) {
   .project-navbar { position: static; }
 }
+
+/* EgoAfford v2: reuse the original palette and component styles. */
+:root { --role-o: #b7424b; --role-i: #3e773c; --role-d: #236caa; }
+section[id], details[id] { scroll-margin-top: 5rem; }
+.publication-header .hero-body { padding-bottom: 2rem; }
+.v2-links { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: center; margin-top: 1.3rem; }
+.release-notice { margin: 1rem auto 0; font-size: .88rem; color: #647181; max-width: 650px; }
+.role-card { border-top: 4px solid; }
+.role-object { border-top-color: var(--role-o); }
+.role-instrument { border-top-color: var(--role-i); }
+.role-destination { border-top-color: var(--role-d); }
+.role-letter { font-size: 1.7rem; font-weight: 700; }
+.role-object .role-letter { color: var(--role-o); }
+.role-instrument .role-letter { color: var(--role-i); }
+.role-destination .role-letter { color: var(--role-d); }
+.role-card .title { margin: .6rem 0; }
+.role-example { margin-top: .8rem; color: #596575; font-size: .9rem; }
+.abstract-text { font-size: 1.05rem; line-height: 1.8; }
+.stat-grid { margin-top: 1.5rem; }
+.figure-stack { display: grid; gap: 2rem; margin-top: 2rem; }
+.table-scroll { overflow-x: auto; border: 1px solid var(--ego-line); border-radius: 12px; }
+.benchmark-table { margin-bottom: 0; font-size: .94rem; }
+.benchmark-table caption { text-align: left; padding: 1rem; font-weight: 600; }
+.benchmark-table td, .benchmark-table th { padding: .75rem; white-space: nowrap; vertical-align: middle; }
+.benchmark-table td { text-align: right; font-variant-numeric: tabular-nums; }
+.benchmark-table thead th { text-align: center; }
+.benchmark-table thead th:first-child { text-align: left; }
+.benchmark-table .family-row th { background: #edf3f8; font-size: .82rem; font-weight: 600; color: #506276; }
+.benchmark-table .after { background: #f5f9fc; font-weight: 700; }
+.benchmark-table .gain { color: #2f6a44; font-weight: 600; }
+.metric-note { font-size: .87rem; line-height: 1.65; color: #596575; margin: 1rem 0 1.5rem; }
+.result-highlights { margin-top: 1.5rem; }
+.result-card { height: 100%; padding: 1.4rem; border-left: 3px solid var(--ego-blue); background: var(--ego-soft); border-radius: 0 10px 10px 0; }
+.demo-card { background: #fff; border: 1px solid var(--ego-line); border-radius: 12px; overflow: hidden; height:100%; }
+.demo-card video { display: block; width: 100%; aspect-ratio:4/3; background:#14202b; }
+.demo-card figcaption { padding:1rem; }
+.demo-card figcaption span { display:block; font-size:.87rem; color:#596575; margin-top:.4rem; }
+.resource-status { margin-top: .7rem; color: #7d602f; font-size: .85rem; }
+.resource-actions [aria-disabled="true"] { cursor: default; color: #6f7885; }
+.legacy-release { margin-top: 1.5rem; border: 1px solid var(--ego-line); border-radius: 10px; padding: 1.2rem; }
+.legacy-release summary { cursor: pointer; font-weight: 600; }
+.legacy-release p { margin: 1rem 0; }
+.legacy-links { display: flex; flex-wrap: wrap; gap: .7rem 1.3rem; }
+.navbar-burger { border:0; background:transparent; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #236caa; outline-offset: 4px; }
+@media screen and (max-width: 768px) {
+ .publication-title.title.is-1 { font-size: 2rem; }
+ .section { padding: 2.5rem 1rem; }
+ .section-heading { font-size: 1.7rem; }
+ .stat-grid { display:grid; grid-template-columns:1fr 1fr; gap:1.4rem .5rem; }
+ .stat-grid .column { padding:.25rem; }
+ .stat-number { font-size:1.85rem; }
+ .benchmark-table { font-size:.82rem; }
+ .benchmark-table td, .benchmark-table th { padding:.55rem; }
+ .demo-card video { max-height: 380px; }
+}
+@media screen and (max-width: 768px) {
+ .columns.is-variable { margin-left: 0; margin-right: 0; }
+ .columns.is-variable > .column { padding-left: .5rem; padding-right: .5rem; }
+}
+
+/* Impeccable layout/polish pass: linear reading order and quieter surfaces. */
+:root {
+  --ego-space-sm: 1rem;
+  --ego-space-md: 1.5rem;
+  --ego-space-lg: 2.5rem;
+  --ego-space-xl: 4rem;
+  --ego-best: #eaf2f8;
+}
+h1, h2, h3 { text-wrap: balance; }
+::selection { background: #d5e6f3; color: #18212f; }
+a { text-underline-offset: .18em; }
+.table-scroll, .citation-box { scrollbar-color: #9aafc1 #edf3f8; scrollbar-width: thin; }
+.feature-card, .resource-card { box-shadow: none; }
+.result-card { border: 1px solid var(--ego-line); border-radius: 10px; }
+.benchmark-table tr.best-trained > th,
+.benchmark-table tr.best-trained > td { background: var(--ego-best); border-bottom-color: #c2d6e5; border-top: 1px solid #c2d6e5; }
+.benchmark-table tr.best-trained > th { color: #174e74; }
+.model-note { display: block; margin-top: .2rem; font-size: .72rem; font-weight: 500; letter-spacing: .01em; color: #315a78; }
+.study-intro { margin-bottom: var(--ego-space-xl); }
+.manipulation-study { width: 100%; }
+.manipulation-study + .manipulation-study { margin-top: var(--ego-space-xl); padding-top: var(--ego-space-xl); border-top: 1px solid #cbdbe7; }
+.study-copy { max-width: 74ch; margin: 0 auto var(--ego-space-lg); }
+.study-copy .title { margin-bottom: var(--ego-space-sm); letter-spacing: -.025em; }
+.study-copy p { line-height: 1.8; }
+.study-copy .metric-note { margin: var(--ego-space-sm) 0 0; }
+.manipulation-study .figure-panel { box-shadow: none; }
+.figure-canvas { background: #fff; padding: var(--ego-space-lg); }
+.simulation-figure { max-width: 640px; margin: 0 auto; }
+.simulation-figure img { max-width: 550px; margin: 0 auto; }
+.simulation-figure .figure-caption { padding: 0 var(--ego-space-lg) var(--ego-space-md); }
+.robot-system-figure { width: 100%; margin: 0 0 var(--ego-space-lg); }
+.robot-system-figure .figure-canvas { padding: var(--ego-space-md); }
+.robot-system-figure .figure-caption { padding: 0 var(--ego-space-md) var(--ego-space-md); }
+.resource-title { align-items: center; gap: .7rem; }
+.resource-icon { width: 1.35rem; height: 1.35rem; object-fit: contain; flex: 0 0 auto; }
+.resource-card { transition: border-color .15s ease-out; }
+.resource-card:hover, .resource-card:focus-within { border-color: #9bb7ca; }
+@media screen and (max-width:768px) {
+ .study-intro { margin-bottom: 2.5rem; }
+ .study-copy .title { font-size: 1.65rem; }
+ .manipulation-study + .manipulation-study { margin-top: 2.5rem; padding-top: 2.5rem; }
+ .figure-canvas { padding: 1.5rem; }
+ .simulation-figure .figure-caption { padding: 0 1.5rem 1.5rem; }
+ .robot-system-figure .figure-canvas { padding: .75rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+ html { scroll-behavior: auto; }
+ .resource-card { transition: none; }
+}

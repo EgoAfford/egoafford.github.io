@@ -1,0 +1,23 @@
+{
+  "paper": {
+    "ready": false,
+    "url": "https://arxiv.org/abs/2608.04533",
+    "label": "Read paper"
+  },
+  "code": {
+    "ready": false,
+    "url": "https://github.com/Pandenotium/EgoAfford-Sa2VA-finetuned",
+    "label": "View code"
+  },
+  "dataset": {
+    "ready": false,
+    "url": "https://huggingface.co/datasets/Pantheonmonilaum/EgoAfford/tree/main/v2",
+    "label": "Download data"
+  },
+  "model": {
+    "ready": false,
+    "url": "https://huggingface.co/Pantheonmonilaum/EgoAfford-Sa2VA-finetuned",
+    "label": "Download weights"
+  },
+  "overview_youtube_id": "Y4DxrAvh8Bw"
+}
