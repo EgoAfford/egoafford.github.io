@@ -16,7 +16,7 @@ The `main` branch contains the current project page. `archive/v1` and the `websi
 
 ## Update resources
 
-Paper and code links are active. The v2 dataset and Sa2VA weights are marked Coming soon with disabled buttons. Keep the URLs in `index.html` and `release-state.json` in sync. After each HF release is uploaded and verified publicly, set its `ready` field to `true`; the script replaces its disabled button with the corresponding download link. Update the static HTML fallback at the same time.
+Paper, code, Synthetic data and Sa2VA weights have active links. The HF data and model repositories were verified publicly on November 30, 2026. Keep the URLs in `index.html` and `release-state.json` in sync, including the static HTML fallback. The previous dataset links to the fixed `v1` tag; the current Synthetic release is under `main/v2/`. Additional real-data annotations remain planned as a separate release.
 
 The overview video is embedded directly in `index.html`, with a matching `overview_youtube_id` in `release-state.json`: [Y4DxrAvh8Bw](https://youtu.be/Y4DxrAvh8Bw). Keep both in sync when replacing it. The privacy-enhanced embed loads lazily and includes a direct YouTube link. The three real-robot demos are served locally from `static/videos` and load only on user request.
 
